@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Star Trail Mudguards – 5 Modelle</title>
+  <meta name="description" content="5 verschiedene Mudguards! Stylisch, robust und günstig für nur 8,90€.">
+  <style>
+    :root{
+      --accent:#7c4a00;   /* Braun */
+      --accent2:#000000;  /* Schwarz */
+      --dark:#000000;     /* Schwarz */
+      --card:#ffffff;     /* Weiß */
+      --gray:#f9fafb;     /* Sehr helles Grau */
+      --radius:14px;
+    }
+ 
+    *{box-sizing:border-box}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;
+      line-height:1.45;
+      margin:0;
+      background:linear-gradient(180deg,#ffffff,#f9fafb);
+      color:var(--dark);
+    }
+ 
+    .container{max-width:1200px;margin:32px auto;padding:0 20px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+ 
+    .logo svg{width:160px;height:auto;display:block}
+ 
+    nav a{margin-left:18px;text-decoration:none;color:var(--dark);font-weight:600}
+ 
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .hero-card{background:linear-gradient(180deg,#ffffff,var(--gray));padding:28px;border-radius:18px;box-shadow:0 8px 30px rgba(12,14,20,0.06)}
+    .kicker{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(124,74,0,0.12);color:var(--accent);font-weight:700;font-size:13px}
+    h1{font-size:34px;margin:12px 0 8px;color:var(--accent)}
+    p.lead{color:var(--accent2);margin:0 0 18px}
+    .cta-row{display:flex;gap:12px;align-items:center}
+    .btn{background:var(--accent);color:white;padding:12px 18px;border-radius:12px;border:0;font-weight:700;cursor:pointer}
+    .btn.secondary{background:transparent;color:var(--dark);border:2px solid rgba(11,18,32,0.06)}
+ 
+    .product-preview{background:linear-gradient(180deg,#ffffff,var(--gray));padding:16px;border-radius:12px;display:flex;flex-direction:column;align-items:center;gap:12px}
+    .product-preview img{width:100%;max-width:360px;border-radius:10px;object-fit:cover}
+    .badge{background:var(--accent2);color:white;padding:6px 10px;border-radius:8px;font-weight:700}
+ 
+    section.products{margin-top:28px}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{background:var(--card);padding:16px;border-radius:14px;box-shadow:0 8px 24px rgba(12,14,20,0.06);display:flex;flex-direction:column}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:10px}
+    .card h3{margin:12px 0 6px;font-size:18px;color:var(--accent)}
+    .price{font-weight:800;margin-top:auto;color:var(--dark)}
+    .features{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+    .chip{padding:6px 8px;border-radius:8px;background:#f1f5f9;color:var(--accent2);font-weight:700;font-size:12px}
+ 
+    .apple-pay-btn{
+      background:black;color:white;border-radius:12px;
+      font-weight:700;padding:14px 20px;display:flex;
+      align-items:center;justify-content:center;gap:10px;
+      margin-top:12px;cursor:pointer;font-size:16px
+    }
+    .apple-pay-btn span{font-family:"SF Pro Text",sans-serif}
+ 
+    footer{margin:48px 0 80px;color:var(--accent2);display:flex;justify-content:space-between;align-items:center}
+ 
+    @media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.hero{grid-template-columns:1fr}}
+    @media (max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:500px){.grid{grid-template-columns:1fr}.hero{gap:14px}.hero-card{padding:18px}.logo svg{width:120px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">
+          <svg width="160" height="60" viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="spray" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffcc00" stop-opacity="0.6"/>
+                <stop offset="100%" stop-color="#ff6600" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="55" fill="url(#spray)"/>
+            <polygon points="60,20 68,50 100,50 74,68 82,100 60,80 38,100 46,68 20,50 52,50"
+                     fill="#ffcc00" stroke="#ff6600" stroke-width="2"/>
+            <text x="120" y="55" font-family="Impact, sans-serif" font-size="28" fill="#ffcc00" stroke="#ff6600" stroke-width="1.5">
+              Star Trail
+            </text>
+            <text x="120" y="85" font-family="Arial Black, sans-serif" font-size="18" fill="#000000">
+              Mudguards
+            </text>
+          </svg>
+        </div>
+      </div>
+      <nav>
+        <a href="#produkte">Produkte</a>
+        <a href="#features">Features</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+ 
+    <main class="hero">
+      <div class="hero-card">
+        <span class="kicker">Neu im Shop</span>
+        <h1>Star Trail Mudguards – Robust & Stylisch</h1>
+        <p class="lead">Entdecke unsere 16 verschiedenen Mudguards in Braun, Weiß und Schwarz – für nur 8,90€ pro Stück.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="scrollToProducts()">Alle Modelle ansehen</button>
+          <button class="btn secondary" onclick="openKontakt()">Anfrage senden</button>
+        </div>
+      </div>
+ 
+      <aside class="product-preview">
+        <img src="Red Bull.jpg" alt="Mudguard Vorschau">
+        <div style="display:flex;gap:10px;align-items:center;justify-content:center;width:100%">
+          <div class="badge">16 Modelle</div>
+          <div style="color:var(--accent2);font-weight:700">8,90€ pro Stück</div>
+        </div>
+      </aside>
+    </main>
+ 
+    <section id="produkte" class="products">
+      <h2 style="margin-bottom:18px;color:var(--accent)">Unsere Mudguards</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="Graffiti2.jpg" alt="Mudguard Streetlife">
+          <h3>Streetlife Edition</h3>
+          <div class="price">8,90€</div>
+          <div class="features">
+            <span class="chip">Blau</span>
+            <span class="chip">Urban Style</span>
+          </div>
+          <div class="apple-pay-btn"> <span>Pay</span></div>
+        </div>
+        <div class="card">
+          <img src="dark.jpg" alt="Mudguard MTB Rider">
+          <h3>MTB Edition</h3>
+          <div class="price">8,90€</div>
+          <div class="features">
+            <span class="chip">Schwarz/Orange</span>
+            <span class="chip">MTB Design</span>
+          </div>
+          <div class="apple-pay-btn"> <span>Pay</span></div>
+        </div>
+        <div class="card">
+          <img src="Graffiti1.jpg" alt="Mudguard Graffiti">
+          <h3>Graffiti Edition</h3>
+          <div class="price">8,90€</div>
+          <div class="features">
+            <span class="chip">Bunt</span>
+            <span class="chip">Graffiti Style</span>
+          </div>
+          <div class="apple-pay-btn"> <span>Pay</span></div>
+        </div>
+        <div class="card">
+          <img src="car.jpg" alt="Mudguard Modell 4">
+          <h3>Car Edition</h3>
+          <div class="price">8,90€</div>
+          <div class="features">
+            <span class="chip">Blau/Rot/Schwarz</span>
+            <span class="chip">Car</span>
+          </div>
+          <div class="apple-pay-btn"> <span>Pay</span></div>
+        </div>
+      </div>
+    </section>
+ 
+    <footer>
+      <div>© 2025 Star Trail Mudguards</div>
+      <div>Alle Preise inkl. MwSt.</div>
+    </footer>
+  </div>
+ 
+  <script>
+    function scrollToProducts(){document.getElementById('produkte').scrollIntoView({behavior:'smooth'})}
+    function openKontakt(){alert('Kontaktformular wird hier eingebaut.')} 
+  </script>
+</body>
+</html>
